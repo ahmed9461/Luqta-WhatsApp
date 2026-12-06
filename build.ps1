@@ -16,7 +16,7 @@ try {
         if ($LASTEXITCODE -ne 0) { throw 'Offline dependency restore failed.' }
     }
     $goVersion = (& $GoExecutable version)
-    if ($LASTEXITCODE -ne 0 -or $goVersion -notmatch 'go1\.27\.3 windows/amd64') { throw 'Use the pinned official Go 1.27.3 Windows x64 SDK.' }
+    if ($LASTEXITCODE -ne 0 -or $goVersion -notmatch 'go1\.27\.4 windows/amd64') { throw 'Use the pinned official Go 1.27.4 Windows x64 SDK.' }
     & $GoExecutable mod verify
     if ($LASTEXITCODE -ne 0) { throw 'Dependency checksum verification failed.' }
     & $GoExecutable test ./...
@@ -54,5 +54,5 @@ try {
     Copy-Item -LiteralPath (Join-Path $goRoot 'LICENSE') -Destination (Join-Path $notices 'GO-LICENSE.txt') -Force
     $inventory | ConvertTo-Json -Depth 4 | Set-Content -LiteralPath (Join-Path $notices 'DEPENDENCIES.json') -Encoding utf8NoBOM
     $source = @(Get-ChildItem -LiteralPath $PSScriptRoot -File | Where-Object { $_.Extension -eq '.go' -or $_.Name -in 'go.mod','go.sum','build.ps1','export-source.ps1','LICENSE','README.md','STORE_PROTOCOL.md' } | Sort-Object Name | ForEach-Object { [ordered]@{file=$_.Name;sha256=(Get-FileHash -LiteralPath $_.FullName).Hash.ToLowerInvariant()} })
-    [ordered]@{format=1;toolchain='go1.27.3';helperSha256=(Get-FileHash -LiteralPath (Join-Path $Output 'Luqta.WhatsApp.exe')).Hash.ToLowerInvariant();source=$source} | ConvertTo-Json -Depth 5 | Set-Content -LiteralPath (Join-Path $Output 'build.json') -Encoding utf8NoBOM
+    [ordered]@{format=1;toolchain='go1.27.4';helperSha256=(Get-FileHash -LiteralPath (Join-Path $Output 'Luqta.WhatsApp.exe')).Hash.ToLowerInvariant();source=$source} | ConvertTo-Json -Depth 5 | Set-Content -LiteralPath (Join-Path $Output 'build.json') -Encoding utf8NoBOM
 } finally { $env:CGO_ENABLED = $previousCgo; $env:LUQTA_WHATSAPP_HELPER = $previousHelper; $env:GOPROXY = $previousProxy; $env:GOSUMDB = $previousSumdb; $env:GOTOOLCHAIN = $previousToolchain; Pop-Location }

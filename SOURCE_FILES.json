@@ -9,7 +9,7 @@
   },
   {
     "file": "build.ps1",
-    "sha256": "35e173b980aefcab3ffd22f0302b2d700d180a50370c7933c73db558fa1f406a"
+    "sha256": "b1f2a98da000f85fb7bdee9b49882f3b3edeb99f8412165e96bd4d056f0c5afc"
   },
   {
     "file": "capture_commands_test.go",
@@ -21,7 +21,7 @@
   },
   {
     "file": "CORRESPONDING_SOURCE.md",
-    "sha256": "b46e34e3af458ea84c76a7017f6804549c23d9e65826d55085ef072d156825a3"
+    "sha256": "8decf355b0c0df25192df33cb5a7156c8258108e07977413d9c361cbddce7967"
   },
   {
     "file": "delivery_test.go",
@@ -236,16 +236,16 @@
     "sha256": "f2d5f89ca451577e17464b9bb596dc0d0ecececb5eaa63622c41b57cd0b7b8cc"
   },
   {
-    "file": "dependencies/proxy/github.com/mattn/go-sqlite3/@v/v1.14.52.info",
-    "sha256": "cf48e858683b7a3860ca07a9084ccd43471be03200d9faf0be0a91de94de5377"
+    "file": "dependencies/proxy/github.com/mattn/go-sqlite3/@v/v1.14.53.info",
+    "sha256": "2982d5e08c768762ead4dd3fd2171cb5e975fec12b3af2aa72e93039bcbf96e3"
   },
   {
-    "file": "dependencies/proxy/github.com/mattn/go-sqlite3/@v/v1.14.52.mod",
+    "file": "dependencies/proxy/github.com/mattn/go-sqlite3/@v/v1.14.53.mod",
     "sha256": "4c08597e14c92d9ed25f1bd14a2242198f0e3011964e798018abceb2ccbe82bf"
   },
   {
-    "file": "dependencies/proxy/github.com/mattn/go-sqlite3/@v/v1.14.52.zip",
-    "sha256": "ebd1fef8e9434fbdc2c94e35b9991df62d472c00170f57fc4f75daa69f658a1b"
+    "file": "dependencies/proxy/github.com/mattn/go-sqlite3/@v/v1.14.53.zip",
+    "sha256": "a1a2f76a2109acba21d65ecb44c1de0f98257fe506737a7acf6959304dd8782c"
   },
   {
     "file": "dependencies/proxy/github.com/ncruces/go-sqlite3-wasm/v6/@v/v6.3.35304.info",
@@ -320,16 +320,16 @@
     "sha256": "e031984c0d738ce9b3ccd19bf06f594fc230db4001182a2c5c7113d30da2717c"
   },
   {
-    "file": "dependencies/proxy/github.com/petermattis/goid/@v/v0.0.0-20260820044319-269ab09b5261.info",
-    "sha256": "f30edf2ce109f1dce1d6931ccf0cd1cd4839b44764578e2042525056a55f7d94"
+    "file": "dependencies/proxy/github.com/petermattis/goid/@v/v0.0.0-20261109124353-7cfa343ad0ab.info",
+    "sha256": "ab377cc0a4543f9c8052368d0b65746d54d15b7311ace44b58ea83cd44f5f172"
   },
   {
-    "file": "dependencies/proxy/github.com/petermattis/goid/@v/v0.0.0-20260820044319-269ab09b5261.mod",
+    "file": "dependencies/proxy/github.com/petermattis/goid/@v/v0.0.0-20261109124353-7cfa343ad0ab.mod",
     "sha256": "7a9463cb866b7b5560996d7d0ce2491c0fcd8c1edae80ad5f159b54223ca9e1d"
   },
   {
-    "file": "dependencies/proxy/github.com/petermattis/goid/@v/v0.0.0-20260820044319-269ab09b5261.zip",
-    "sha256": "fd753d0c037da0a83bddecdafe5c1f53a557905d2c70d7978ffd75053aafa9e8"
+    "file": "dependencies/proxy/github.com/petermattis/goid/@v/v0.0.0-20261109124353-7cfa343ad0ab.zip",
+    "sha256": "44c18933d7068bec0a6ca9bd65a9ac6f6231cc2852c4fd6c97f99b100d0a8710"
   },
   {
     "file": "dependencies/proxy/github.com/pkg/errors/@v/v0.9.1.info",
@@ -452,52 +452,40 @@
     "sha256": "e08e0cf6a1f7a67c40fe6bfe6ae918a7163a43359498b238301e9a7ea967e720"
   },
   {
-    "file": "dependencies/proxy/go.mau.fi/libsignal/@v/v0.2.2.info",
-    "sha256": "d9921bce80b410743a4d68dbbc7f6feb75c473db43ca5af5a6e4065dea389edb"
+    "file": "dependencies/proxy/go.mau.fi/libsignal/@v/v0.2.3.info",
+    "sha256": "490e0790ca0b25283d68be14a778d89eaa0ca6f64cf9bf909677c2537e679f5a"
   },
   {
-    "file": "dependencies/proxy/go.mau.fi/libsignal/@v/v0.2.2.mod",
-    "sha256": "5db1f627fec2215035f9e1f25950f9251268d612319952dd77df9ccd6720329e"
+    "file": "dependencies/proxy/go.mau.fi/libsignal/@v/v0.2.3.mod",
+    "sha256": "3a2417dbb1ba8ac9f711570e5d0e1a5e42a8ae18daa37767ac5586dc4453b1aa"
   },
   {
-    "file": "dependencies/proxy/go.mau.fi/libsignal/@v/v0.2.2.zip",
-    "sha256": "12b60a71250f3996749acb2ba454a34d360801ef314d3e32c7dbb4da240a807b"
+    "file": "dependencies/proxy/go.mau.fi/libsignal/@v/v0.2.3.zip",
+    "sha256": "161369cd4cab7b636cad7c04e6562a64a9b36c83c840112014ce0e288fdcf862"
   },
   {
-    "file": "dependencies/proxy/go.mau.fi/util/@v/v0.10.1.info",
-    "sha256": "d63b080b39432ff00aa4328d1c5d49bc03f30fafed3d4f42e2848ba5e60ab69d"
+    "file": "dependencies/proxy/go.mau.fi/util/@v/v0.11.1.info",
+    "sha256": "cf9cf76cca66f0d9a9cd17aa12523159dced08e232a9fd315bbd566f9e40be19"
   },
   {
-    "file": "dependencies/proxy/go.mau.fi/util/@v/v0.10.1.mod",
-    "sha256": "a8bc3be2519b5bc5f40955e3fa65e79cfd190b56dcc825ded6de40cdb315018f"
+    "file": "dependencies/proxy/go.mau.fi/util/@v/v0.11.1.mod",
+    "sha256": "16789f2fe7da77ab0376f144bba960a695932e329d39b8d3c42132b76e51e443"
   },
   {
-    "file": "dependencies/proxy/go.mau.fi/util/@v/v0.10.1.zip",
-    "sha256": "8c6c74612df1673fc69480ecb022ca042f9e8f0faeeccdc3c313d8e5b27951ac"
+    "file": "dependencies/proxy/go.mau.fi/util/@v/v0.11.1.zip",
+    "sha256": "9b8ef421125c21b1f00cc2f1d3bd810daf86ec7c9e3d8be699c67252a5efd6fa"
   },
   {
-    "file": "dependencies/proxy/go.mau.fi/whatsmeow/@v/v0.0.0-20260929112325-8b41cfe6d9c4.info",
-    "sha256": "516cdb4a681cdbaaed9ec1e7a57d4806e5f597d64896b87e69ed9e5d318c9ded"
+    "file": "dependencies/proxy/go.mau.fi/whatsmeow/@v/v0.0.0-20261202155347-f9f3b1a41006.info",
+    "sha256": "426ec9c8a65e2424735df26d798842135b8446c1e078d4716a8512845b67b7f5"
   },
   {
-    "file": "dependencies/proxy/go.mau.fi/whatsmeow/@v/v0.0.0-20260929112325-8b41cfe6d9c4.mod",
-    "sha256": "91a7e7d12b773564c3e5a52a3a249335a937cb38f8fdec8e66baef7f92f8b873"
+    "file": "dependencies/proxy/go.mau.fi/whatsmeow/@v/v0.0.0-20261202155347-f9f3b1a41006.mod",
+    "sha256": "f85f0aa5354424b709ce8c36f54bb29f053dc153e2f952868fb5f3a716a8ed1b"
   },
   {
-    "file": "dependencies/proxy/go.mau.fi/whatsmeow/@v/v0.0.0-20260929112325-8b41cfe6d9c4.zip",
-    "sha256": "895924791900fcaa5524ea6b60ef3029f8eba300bc0d03a1e488a9877ac202a9"
-  },
-  {
-    "file": "dependencies/proxy/golang.org/x/crypto/@v/v0.52.0.info",
-    "sha256": "0ff3bb7444f676ed8e48de7ee061dbfee3b7a4ccd3df55b7b1ecfcb2e5e2357a"
-  },
-  {
-    "file": "dependencies/proxy/golang.org/x/crypto/@v/v0.52.0.mod",
-    "sha256": "92137c1682719fd08f1a102fffcf3f45275d1c3aab815a5e110d58c42fcb0e49"
-  },
-  {
-    "file": "dependencies/proxy/golang.org/x/crypto/@v/v0.52.0.zip",
-    "sha256": "a4dca44f467a3d8745aef41147c7bc6a90cdcfda9c42ae0585888bf046c7941e"
+    "file": "dependencies/proxy/go.mau.fi/whatsmeow/@v/v0.0.0-20261202155347-f9f3b1a41006.zip",
+    "sha256": "027eb409e773a2b36adb84b102d03a69e81c320a221b16e4a12d392c08cf31d8"
   },
   {
     "file": "dependencies/proxy/golang.org/x/crypto/@v/v0.57.0.info",
@@ -512,64 +500,76 @@
     "sha256": "856c916b92f1fc5b53983c04f6249f632f56c47ebc003bbcdfc503500dfb58b8"
   },
   {
-    "file": "dependencies/proxy/golang.org/x/exp/@v/v0.0.0-20260908205506-85c1c2202aba.info",
-    "sha256": "6d3ca783dfaed9e0eaa1fe76c6eadc3b056d5e18821d8bdd74950e01e7efd3c9"
+    "file": "dependencies/proxy/golang.org/x/crypto/@v/v0.58.0.info",
+    "sha256": "b11aa615962a25256853dcf67838352d2f5523f6719a8d75181ebcbb7ce615ec"
   },
   {
-    "file": "dependencies/proxy/golang.org/x/exp/@v/v0.0.0-20260908205506-85c1c2202aba.mod",
-    "sha256": "aba4b65ccaa5b38b2bc6a07c3e059a7963c766f7a934393dbe1c1075215d85c7"
+    "file": "dependencies/proxy/golang.org/x/crypto/@v/v0.58.0.mod",
+    "sha256": "938883ec4a74e7fc05c46269e924dda334c2b7ca7ca219e4d27ca56d1891ccd3"
   },
   {
-    "file": "dependencies/proxy/golang.org/x/exp/@v/v0.0.0-20260908205506-85c1c2202aba.zip",
-    "sha256": "47318373d2349a65c11daee4239024de4170ced40d9c23add5523c78b5a13c07"
+    "file": "dependencies/proxy/golang.org/x/crypto/@v/v0.58.0.zip",
+    "sha256": "b0a45594cda20ddb4264d84aeff9b588b8570bf6a2833c51a0b821734a298d95"
   },
   {
-    "file": "dependencies/proxy/golang.org/x/mod/@v/v0.41.0.info",
-    "sha256": "bed4e9e321ace8501613625b04436dbbaebc1821d01b9bc5306da23fcc9a7dfc"
+    "file": "dependencies/proxy/golang.org/x/crypto/@v/v0.59.0.info",
+    "sha256": "bb638ce3643638f197c0bfc036e9153dc6212dc50986a402f8225486aae0c175"
   },
   {
-    "file": "dependencies/proxy/golang.org/x/mod/@v/v0.41.0.mod",
-    "sha256": "fc5b64ef51fd92f4b8763ebbd6fa95a70069d299c7de0f7c66661ef24283eb0c"
+    "file": "dependencies/proxy/golang.org/x/crypto/@v/v0.59.0.mod",
+    "sha256": "56b5c7e9254d137bc34876aa0d910f78fb0620f7302baa3ca278465a074ca94e"
   },
   {
-    "file": "dependencies/proxy/golang.org/x/mod/@v/v0.41.0.zip",
-    "sha256": "201e678d0a35b18b246abe58d80017b75d60be21cbaf4cbb9e963b48872565a9"
+    "file": "dependencies/proxy/golang.org/x/crypto/@v/v0.59.0.zip",
+    "sha256": "b5cff645013a39d6b3348dce3c53eb452de71309f9a6831c5b12b3f8d6caf1d2"
   },
   {
-    "file": "dependencies/proxy/golang.org/x/net/@v/v0.58.0.info",
-    "sha256": "23ef0a0b81202308d951cf9b227d79df6035107e71e1d5cc02621610c3da8290"
+    "file": "dependencies/proxy/golang.org/x/exp/@v/v0.0.0-20261113113407-e3970619a1a4.info",
+    "sha256": "32097f182110071d92782f03a0be5d76bb9f2c406d658b6e422fdab9c79fe86c"
   },
   {
-    "file": "dependencies/proxy/golang.org/x/net/@v/v0.58.0.mod",
-    "sha256": "7527ef545bf4e1ec8e38b4afddcc46480d75d3c2ae38a80cff1831d3152fabfe"
+    "file": "dependencies/proxy/golang.org/x/exp/@v/v0.0.0-20261113113407-e3970619a1a4.mod",
+    "sha256": "37378f5cab37aac2fd17fa519b29a989688145344853e4c578ba6710f87aede5"
   },
   {
-    "file": "dependencies/proxy/golang.org/x/net/@v/v0.58.0.zip",
-    "sha256": "aa78bbf8d55db3e6995630165e2bcd7dce6d0b8831c166fa03b80ac94fb650e7"
+    "file": "dependencies/proxy/golang.org/x/exp/@v/v0.0.0-20261113113407-e3970619a1a4.zip",
+    "sha256": "0ecdcbef74fa09f0927b6f48ad7225741c6fb4f26fe8bb24fc69e3ed97a1551f"
   },
   {
-    "file": "dependencies/proxy/golang.org/x/net/@v/v0.59.0.info",
-    "sha256": "f2f059aefc08c37826ae9739869ef4d9324e147c9897a79a5de3f2e2d2f00900"
+    "file": "dependencies/proxy/golang.org/x/mod/@v/v0.42.0.info",
+    "sha256": "df5239db2018ccccd1716cd51244a1d37e2b1b6567a4d9d235eadcb9c4a4a40d"
   },
   {
-    "file": "dependencies/proxy/golang.org/x/net/@v/v0.59.0.mod",
-    "sha256": "f7034587fa012c43de66d8c276ddab161032931abf116a629daa8d66f1c80023"
+    "file": "dependencies/proxy/golang.org/x/mod/@v/v0.42.0.mod",
+    "sha256": "92defdc3237bf4f850e9e5c7d7ad6d06b9ef6a10caa12c2c8e54150a4c370270"
   },
   {
-    "file": "dependencies/proxy/golang.org/x/net/@v/v0.59.0.zip",
-    "sha256": "1dc3bf31fcebe80d393288ac8fe5cac7f0e82e9b3a2630021dcdf5ffbfa3f601"
+    "file": "dependencies/proxy/golang.org/x/mod/@v/v0.42.0.zip",
+    "sha256": "2770e372e42c30dd498d63bb094fe257edfad6882c611f8e0d82925feac159f3"
   },
   {
-    "file": "dependencies/proxy/golang.org/x/net/@v/v0.60.0.info",
-    "sha256": "374e92c32cc0392f788b8904f77fd3d400df28def232813a9f2b3fa9e36205f0"
+    "file": "dependencies/proxy/golang.org/x/mod/@v/v0.43.0.info",
+    "sha256": "46a7269ff11ab43214098f9ef935aa3982a75b7decdb0c1d5ddbb2ecf61114a6"
   },
   {
-    "file": "dependencies/proxy/golang.org/x/net/@v/v0.60.0.mod",
-    "sha256": "f7034587fa012c43de66d8c276ddab161032931abf116a629daa8d66f1c80023"
+    "file": "dependencies/proxy/golang.org/x/mod/@v/v0.43.0.mod",
+    "sha256": "5d7532210906b985f7a3eb81f3f1ee248aa7e7cf1e179fdd8c2b7715671e522c"
   },
   {
-    "file": "dependencies/proxy/golang.org/x/net/@v/v0.60.0.zip",
-    "sha256": "052e0453db47a96ae9567503e7c95ea925ab52682cb1cec31250541f7160107e"
+    "file": "dependencies/proxy/golang.org/x/mod/@v/v0.43.0.zip",
+    "sha256": "11b3093d75f4fccd371a6f87f8739eb61671b293ad1e8fa1f33ba5d9206fb717"
+  },
+  {
+    "file": "dependencies/proxy/golang.org/x/net/@v/v0.62.0.info",
+    "sha256": "6adc90d9df36b729ca3e6bb697f9743faf486b09dce49afffb731f724b508c7d"
+  },
+  {
+    "file": "dependencies/proxy/golang.org/x/net/@v/v0.62.0.mod",
+    "sha256": "7bbcec6b6af859939ec01bbe5234e556c867bf80e171abc23ad16c2c8e3951fe"
+  },
+  {
+    "file": "dependencies/proxy/golang.org/x/net/@v/v0.62.0.zip",
+    "sha256": "50e869800f4921e910eb6550369f937c7187d130a7f7f78a26ef9b589a7071a6"
   },
   {
     "file": "dependencies/proxy/golang.org/x/sync/@v/v0.23.0.info",
@@ -582,6 +582,30 @@
   {
     "file": "dependencies/proxy/golang.org/x/sync/@v/v0.23.0.zip",
     "sha256": "c19a11baba5c1a093cb4fd2f6d0d8d79673c97a82cb0fe2d693c9b6ad84f0f82"
+  },
+  {
+    "file": "dependencies/proxy/golang.org/x/sync/@v/v0.24.0.info",
+    "sha256": "d12e1a2d422a79235baceab349c3c55ab3de707214338884cade9af3bb1a5b70"
+  },
+  {
+    "file": "dependencies/proxy/golang.org/x/sync/@v/v0.24.0.mod",
+    "sha256": "febf4fed5dc12c0de24528f7065bf071cc74a2424070194aaf24617b91066cda"
+  },
+  {
+    "file": "dependencies/proxy/golang.org/x/sync/@v/v0.24.0.zip",
+    "sha256": "ca3fcf3ea8259e75891f7947e1a816a5b89402c542d45d8bbbd9e061b0c58019"
+  },
+  {
+    "file": "dependencies/proxy/golang.org/x/sync/@v/v0.25.0.info",
+    "sha256": "4f3e9b5a3237f99d873d63d8371c18f344fa3438fa22b96207d6614b8cf975a3"
+  },
+  {
+    "file": "dependencies/proxy/golang.org/x/sync/@v/v0.25.0.mod",
+    "sha256": "febf4fed5dc12c0de24528f7065bf071cc74a2424070194aaf24617b91066cda"
+  },
+  {
+    "file": "dependencies/proxy/golang.org/x/sync/@v/v0.25.0.zip",
+    "sha256": "c27da17d7e217dec0c2f8c715e5ce2b92815fa76fc08da13c41a73dd6a67dfe0"
   },
   {
     "file": "dependencies/proxy/golang.org/x/sys/@v/v0.29.0.info",
@@ -608,6 +632,30 @@
     "sha256": "3a47e06431ba1e24d5b2aca3a7ce31fd13faff34df3e5d8e63f105ff9d0c1786"
   },
   {
+    "file": "dependencies/proxy/golang.org/x/sys/@v/v0.49.0.info",
+    "sha256": "b1eeba05824e4c555cee0454171f3dbc0b9bce51e322237b5bd98ceb14a62346"
+  },
+  {
+    "file": "dependencies/proxy/golang.org/x/sys/@v/v0.49.0.mod",
+    "sha256": "9522f4c9806d1c26586ea80fa56292929bd295865e71981927f52996c6b1c831"
+  },
+  {
+    "file": "dependencies/proxy/golang.org/x/sys/@v/v0.49.0.zip",
+    "sha256": "e73a06591ca0d7016ce3ccb45c36a8ed7128468aecc1a357f94d815c760c6b31"
+  },
+  {
+    "file": "dependencies/proxy/golang.org/x/sys/@v/v0.50.0.info",
+    "sha256": "66d20b66b4e79360b772477ae1dcf4de59404583e01052192f7400facd03c05d"
+  },
+  {
+    "file": "dependencies/proxy/golang.org/x/sys/@v/v0.50.0.mod",
+    "sha256": "9522f4c9806d1c26586ea80fa56292929bd295865e71981927f52996c6b1c831"
+  },
+  {
+    "file": "dependencies/proxy/golang.org/x/sys/@v/v0.50.0.zip",
+    "sha256": "b115e8a144a7c9d1df3ffb8af20b283e162844b5b624a97ee342955cca69b9e6"
+  },
+  {
     "file": "dependencies/proxy/golang.org/x/sys/@v/v0.6.0.info",
     "sha256": "0485e4a15a185169a81453fffe74155c8bb5de968f2dc7b42f3ae2907c5e7bd8"
   },
@@ -620,16 +668,28 @@
     "sha256": "8c15860e3850e3cea5a7186bb79b8cf98f513d9ac5498099d3bddfd49c6dfc3f"
   },
   {
-    "file": "dependencies/proxy/golang.org/x/term/@v/v0.46.0.info",
-    "sha256": "9cc8085269ff2b8089d9b7e91363a1dd9d822d94e5c33c79bfc768cae41de5eb"
+    "file": "dependencies/proxy/golang.org/x/term/@v/v0.47.0.info",
+    "sha256": "cb0fa8a9dcf9f9ab5849f254e285d0465691f97825b19d0eda8e82bdad64bb23"
   },
   {
-    "file": "dependencies/proxy/golang.org/x/term/@v/v0.46.0.mod",
-    "sha256": "f94c7bd036a7d189950b7759a3f105e7bcc7164dc89d80d186c7e8a903d6c332"
+    "file": "dependencies/proxy/golang.org/x/term/@v/v0.47.0.mod",
+    "sha256": "cfc437810b8822bf57ca3ea4e39ebd418dd5671d72f2b110ce5a3164fa541b0b"
   },
   {
-    "file": "dependencies/proxy/golang.org/x/term/@v/v0.46.0.zip",
-    "sha256": "9147fdd982f1aed1392183d5b48055f4f74c85d496604766c7f0b1d3bbd61c7c"
+    "file": "dependencies/proxy/golang.org/x/term/@v/v0.47.0.zip",
+    "sha256": "d990d5ab94dfa41ba980645b721bba7490064337a01bb03e6cacace70e8df0bf"
+  },
+  {
+    "file": "dependencies/proxy/golang.org/x/term/@v/v0.48.0.info",
+    "sha256": "b60825efbf127cf4f6262878b6fc566a2db84ef921acef34cc871ed1cb03f04a"
+  },
+  {
+    "file": "dependencies/proxy/golang.org/x/term/@v/v0.48.0.mod",
+    "sha256": "318f24e4b41f082587d444e6b2053bd9ec2a6149f9b19772c3256d037123da6e"
+  },
+  {
+    "file": "dependencies/proxy/golang.org/x/term/@v/v0.48.0.zip",
+    "sha256": "3f6dfe1b6031005d556ad54027c191636299aa4496fd631d1b1dcd23ada8bec7"
   },
   {
     "file": "dependencies/proxy/golang.org/x/text/@v/v0.42.0.info",
@@ -644,16 +704,28 @@
     "sha256": "a7b64e003056b6470303f408202098d8f3714a115f23091b8cac85edeb265476"
   },
   {
-    "file": "dependencies/proxy/golang.org/x/tools/@v/v0.49.0.info",
-    "sha256": "96121a4335b289b365ce47b0aebecfa1101ecc8cc0bb68498cde42b165e4f0d2"
+    "file": "dependencies/proxy/golang.org/x/text/@v/v0.43.0.info",
+    "sha256": "9bcbfda1bbd803b06a02932a06d8a1ba56e2bc944ce30674e415e010b48580fb"
   },
   {
-    "file": "dependencies/proxy/golang.org/x/tools/@v/v0.49.0.mod",
-    "sha256": "86e34efea35b8aa52aabff0ea18c0ef217f074dff67ef7b4c700ae833968cf62"
+    "file": "dependencies/proxy/golang.org/x/text/@v/v0.43.0.mod",
+    "sha256": "63270b8ca6290a720212e1d6e58b8d12a8aa315a1cb960411d7ec2998c0aab59"
   },
   {
-    "file": "dependencies/proxy/golang.org/x/tools/@v/v0.49.0.zip",
-    "sha256": "babd2d5a0ccf4eac49b6c9785be2b9e39b261097ad8b8a6b92578b9f248703d5"
+    "file": "dependencies/proxy/golang.org/x/text/@v/v0.43.0.zip",
+    "sha256": "b75131f628f6e2e4892fd638d33127e952a5027775e0162b94ba069cb4e13863"
+  },
+  {
+    "file": "dependencies/proxy/golang.org/x/text/@v/v0.44.0.info",
+    "sha256": "d1b39b58676cc232d4afbd353f21bf09ef6df20a64d7270753b4eba3ae2c8d85"
+  },
+  {
+    "file": "dependencies/proxy/golang.org/x/text/@v/v0.44.0.mod",
+    "sha256": "3ca6d2dce274503d9a474a63448b0afac858be1cac8e6ea5dfdb1d0c38bb64da"
+  },
+  {
+    "file": "dependencies/proxy/golang.org/x/text/@v/v0.44.0.zip",
+    "sha256": "e51c60a7d121a493048b1638023983ce183bd5d70df1db495423ce1415663202"
   },
   {
     "file": "dependencies/proxy/golang.org/x/tools/@v/v0.50.0.info",
@@ -666,6 +738,30 @@
   {
     "file": "dependencies/proxy/golang.org/x/tools/@v/v0.50.0.zip",
     "sha256": "74da5c066c6e4e1a44eff7938cb180341a39c5136852c41660c070fd5b850a03"
+  },
+  {
+    "file": "dependencies/proxy/golang.org/x/tools/@v/v0.52.0.info",
+    "sha256": "0bbc32e1b866c61f8f63659aa1f08bdac5cd4675b41f6ce4e60725498b51e8a9"
+  },
+  {
+    "file": "dependencies/proxy/golang.org/x/tools/@v/v0.52.0.mod",
+    "sha256": "b4272bcb2c99901b1878e04a56c8a584ac1dce9d5844a3c1cc68a627546fe6fe"
+  },
+  {
+    "file": "dependencies/proxy/golang.org/x/tools/@v/v0.52.0.zip",
+    "sha256": "90b2a941aa5f2fe87564b8e38c3f03796de2e3597b7f4c52a9a6a53201b32c48"
+  },
+  {
+    "file": "dependencies/proxy/golang.org/x/tools/@v/v0.52.1-0.20261106145633-d407941a339a.info",
+    "sha256": "917a25a28ceb0916cf5b2250980ae1761d4223783f62ab88794b5a5180b0340c"
+  },
+  {
+    "file": "dependencies/proxy/golang.org/x/tools/@v/v0.52.1-0.20261106145633-d407941a339a.mod",
+    "sha256": "b4272bcb2c99901b1878e04a56c8a584ac1dce9d5844a3c1cc68a627546fe6fe"
+  },
+  {
+    "file": "dependencies/proxy/golang.org/x/tools/@v/v0.52.1-0.20261106145633-d407941a339a.zip",
+    "sha256": "2ad5dae9407fef3badb3cd2d073e108911cad7415ab0ee98b87ddb64e2c333af"
   },
   {
     "file": "dependencies/proxy/golang.org/x/tools/go/expect/@v/v0.1.1-deprecated.info",
@@ -690,18 +786,6 @@
   {
     "file": "dependencies/proxy/golang.org/x/tools/go/packages/packagestest/@v/v0.1.1-deprecated.zip",
     "sha256": "15792a78ef9338b2c08d5010b24211f85c4d39e8c31db316f1ca4a891605ed01"
-  },
-  {
-    "file": "dependencies/proxy/google.golang.org/protobuf/@v/v1.36.11.info",
-    "sha256": "2156715d128777c2a6fae6107d12a0ab60c2b1deed4fba5a2b2481c68911082a"
-  },
-  {
-    "file": "dependencies/proxy/google.golang.org/protobuf/@v/v1.36.11.mod",
-    "sha256": "a75c105a852fbd8da8d8cfac09c2eab9a206cfd27ed37c973737e23f632ca96e"
-  },
-  {
-    "file": "dependencies/proxy/google.golang.org/protobuf/@v/v1.36.11.zip",
-    "sha256": "14983d36c56a814ed91b6d652f2b8f895baba1b84eb43b28a0b132c8637cd274"
   },
   {
     "file": "dependencies/proxy/google.golang.org/protobuf/@v/v1.36.12.info",
@@ -793,15 +877,15 @@
   },
   {
     "file": "export-source.ps1",
-    "sha256": "fc512d1e6f58321258b9dc402cc3ddc2533a0b48dc29875734a8560573504071"
+    "sha256": "bc44adb4c14dca12afe510c12d821fa32e26e13d18fb8f6b66833b50ccf34b25"
   },
   {
     "file": "go.mod",
-    "sha256": "7710ed4a13dc713cbeaaa99c48429daf12260e4e0f5e6d30a4a6947a1b472063"
+    "sha256": "5f747bd0e148230eff6ef1857054f5961e49a98971c2d3680d75ef2170d34a88"
   },
   {
     "file": "go.sum",
-    "sha256": "7943f4510813029b18c399870d828621417c287b5d80258f8dc92611db9c878c"
+    "sha256": "f7ee1c557575f9fd88e42f27d89d5f62ff6a464e1b4e75f883bf4b9ba05f7273"
   },
   {
     "file": "LICENSE",
@@ -821,7 +905,7 @@
   },
   {
     "file": "README.md",
-    "sha256": "1ec0cfea2626ae643aa9667217c5f2283cf2610b79cd3a2e8043050389930fec"
+    "sha256": "3f12f725942097676163b7c82aa55c59048be3a779bb73206d31e96727c54a02"
   },
   {
     "file": "replies_test.go",
